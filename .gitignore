@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
